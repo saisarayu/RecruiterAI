@@ -4,10 +4,11 @@ import MessageBoxBottomLeft from "./MessageBoxBottomLeft";
 import MessageBoxBottomRight from "./MessageBoxBottomRight";
 
 const Hero = () => {
-  return (
-    <section className="w-screen h-screen bg-black text-white relative">
+  return (<section
+  id="testimonials"
+  className="w-screen h-screen bg-black text-white relative"
+>
 
-      {/* ALL TESTIMONIAL IMAGES */}
       <MessageBox />
       <MessageBoxRight />
       <MessageBoxBottomLeft />

@@ -13,7 +13,16 @@ const Navbar = () => {
         <div className="hidden md:flex gap-10 text-gray-300">
           <a href="#" className="hover:text-white">Solution</a>
           <a href="#" className="hover:text-white">Impact</a>
-          <a href="#" className="hover:text-white">Testimonials</a>
+<a
+  onClick={() =>
+    document
+      .getElementById("testimonials")
+      ?.scrollIntoView({ behavior: "smooth" })
+  }
+  className="hover:text-white cursor-pointer"
+>
+  Testimonials
+</a>
           <a href="#" className="hover:text-white">FAQ</a>
         </div>
 
